@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# Block internal documentation from being indexed
+Disallow: /docs/
+Disallow: /terms.html
+Disallow: /privacy.html
+
+# Prevent duplicate or unnecessary indexing
+Disallow: /assets/
+
+# Sitemap location
+Sitemap: https://example.org/sitemap.xml
+

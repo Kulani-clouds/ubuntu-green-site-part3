@@ -1,0 +1,17 @@
+Mozilla. (2024) MDN Web Docs: HTML – HyperText Markup Language. Available at: https://developer.mozilla.org/en-US/docs/Web/HTML
+ (Accessed: 17 November 2025).
+
+Mozilla. (2024) MDN Web Docs: Accessibility. Available at: https://developer.mozilla.org/en-US/docs/Web/Accessibility
+ (Accessed: 17 November 2025).
+
+World Wide Web Consortium (W3C). (2018) Web Content Accessibility Guidelines (WCAG) 2.1. Available at: https://www.w3.org/TR/WCAG21/
+ (Accessed: 17 November 2025).
+
+Leaflet. (2024) Leaflet – an open-source JavaScript library for mobile-friendly interactive maps. Available at: https://leafletjs.com
+ (Accessed: 17 November 2025).
+
+PayFast. (2024) Developer Documentation. Available at: https://www.payfast.co.za/developers/
+ (Accessed: 17 November 2025).
+
+Mozilla. (2024) MDN Web Docs: Client-side form validation. Available at: https://developer.mozilla.org/en-US/docs/Learn/Forms/Form_validation
+ (Accessed: 17 November 2025). 

@@ -1,0 +1,86 @@
+DEVELOPMENT LOG – UBUNTU GREEN SOLUTIONS WEBSITE
+------------------------------------------------
+
+2025-09-21 – Project Initiation
+- Reviewed PoE Part 1 requirements and rubric.
+- Created initial folder structure (assets/, css/, js/, img/, docs/).
+- Drafted project proposal: website goals, objectives, and features.
+- Collected content for “About”, “Projects”, and “Volunteer” pages.
+- Sourced placeholder images legally and documented sources.
+
+2025-09-28 – Part 1 Development
+- Created HTML structure for all pages (index, about, projects, enquiry, contact).
+- Linked all pages with consistent navigation menu.
+- Ensured proper semantic HTML (header, nav, main, section).
+- Added project copy, team profiles, and base content.
+- Tested links and basic navigation in browser.
+- Added README.md with Part 1 references.
+
+2025-10-05 – Start of Part 2 (CSS + UX)
+- Implemented global stylesheet (styles.css).
+- Added grid layouts for gallery and project cards.
+- Styled navigation, hero section, footer, and team section.
+- Added responsive image behaviour using max-width and auto height.
+- Ensured the site passes mobile viewport test.
+- Added hover/focus pseudo-selectors for accessibility.
+- Conducted first mobile responsiveness test (Chrome dev tools).
+
+2025-10-12 – Part 2 Improvements After Feedback
+- Fixed horizontal scrolling on small screens.
+- Updated footer text size for mobile (media queries).
+- Added minimum 3 media queries for tablet and phone.
+- Improved colour contrast for text and buttons.
+- Cleaned CSS to remove unused classes.
+- Added comments throughout stylesheet.
+- Re-organised file structure according to feedback.
+- Updated README.md with Part 2 changelog and additional references.
+
+2025-10-26 – Start Part 3 (JavaScript Functionality)
+- Created part3.js file and linked it across the entire website.
+- Implemented accordion interaction for collapsible sections.
+- Added dynamic content loading for the “Latest Updates” section.
+- Added search function with real-time filtering.
+- Created image gallery with lightbox functionality.
+- Added JS-based responsive navigation improvements.
+
+2025-11-02 – Forms + Validation
+- Built enquiry form (enquiry.html) with required fields.
+- Added custom JavaScript validation (name, email, message).
+- Implemented enquiry response output block with user feedback.
+- Built contact form with mailto: integration.
+- Ensured form handles required, email format, and empty input errors.
+- Added error messages directly below form fields.
+
+2025-11-09 – Maps + External APIs
+- Integrated Leaflet.js for interactive map.
+- Configured map markers and popup for Johannesburg office.
+- Ensured Leaflet fails gracefully if API does not load.
+- Added <link> and <script> tags for Leaflet CDN.
+
+2025-11-12 – SEO Optimization
+- Added meta title, description, and keyword tags to every page.
+- Added Open Graph metadata for social media preview.
+- Optimised image alt attributes based on content.
+- Improved URL naming consistency and internal linking.
+- Generated robots.txt and sitemap.xml for search engines.
+
+2025-11-14 – Final Adjustments & Clean Up
+- Completed accessibility checklist (WCAG).
+- Added pseudo-selectors (:hover, :focus, nth-child patterns).
+- Consolidated CSS and removed duplicate styles.
+- Improved responsive scaling of images in About page.
+- Added changelog and updated README.md.
+- Added Harvard references list to /docs/references.txt.
+
+2025-11-16 – GitHub & Final Upload Prep
+- Created GitHub repository and initial commit.
+- Committed Part 2 changes with descriptive commit messages.
+- Added commits for JavaScript, SEO updates, and form validation.
+- Uploaded final project structure with documentation.
+- Double-checked folder organisation and file paths.
+
+2025-11-17 – Final Review
+- Tested all pages in Chrome, Firefox, and mobile simulator.
+- Confirmed interactive elements are functioning (maps, gallery, forms).
+- Validated HTML through W3C validator.
+- Submitted final PoE along with repository link.
